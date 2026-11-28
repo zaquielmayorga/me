@@ -1,0 +1,11 @@
+/* Bloque de presentación añadido a la home (px por el font-size raíz de Canva). */
+.zm-intro{background:var(--crema);color:var(--tinta);font-family:var(--serif);text-align:center;padding:56px 20px;font-size:19px;line-height:1.6;font-kerning:normal}
+.zm-intro *{box-sizing:border-box;font-family:var(--serif)}
+.zm-intro h1{color:var(--verde);font-size:clamp(28px,4.4vw,44px);line-height:1.2;font-weight:600;margin:0 auto 16px;max-width:760px}
+.zm-intro p{max-width:680px;margin:0 auto 24px}
+.zm-cards{list-style:none;margin:0 auto 24px;padding:0;max-width:1000px;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.zm-cards a{display:block;height:100%;padding:22px 16px;border:1px solid var(--oro);color:var(--tinta);text-decoration:none;background:#fbf8f0}
+.zm-cards a:hover,.zm-cards a:focus-visible{background:var(--crema-2);outline:2px solid var(--verde)}
+.zm-cards strong{display:block;color:var(--marino);font-size:22px;margin-bottom:6px}
+.zm-cards span{display:block;font-size:17px}
+.zm-intro .zm-yt{display:inline-block;padding:12px 26px;background:var(--verde);color:var(--crema);text-decoration:none;letter-spacing:.05em}
