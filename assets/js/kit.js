@@ -13,7 +13,7 @@
  */
 (function () {
   'use strict';
-  var KIT_FORM_ID = '[PENDIENTE_KIT_FORM_ID]';
+  var KIT_FORM_ID = '10256696';
   var configurado = /^\d+$/.test(KIT_FORM_ID);
 
   document.querySelectorAll('form.kit-form').forEach(function (form) {
