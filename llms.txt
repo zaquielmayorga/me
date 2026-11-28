@@ -6,7 +6,7 @@ Contacto: Info@zaquiel.com. Los enlaces a Amazon de la sección de favoritos son
 
 ## Secciones
 
-- [Inicio](https://zaquiel.com/): presentación de Zaquiel Mayorga y galería fotográfica.
+- [Inicio](https://zaquiel.com/): portada con presentación (hero), último vídeo de YouTube, accesos a la guía, el test de colorimetría y los favoritos, y formulario para recibir la guía. La asesoría de imagen está en su propia sección.
 - [Guía de estilo old money: 10 básicos](https://zaquiel.com/guia/): guía gratuita en PDF que se recibe por correo.
 - [Test de colorimetría](https://zaquiel.com/test/): 10 preguntas para orientarse entre primavera, verano, otoño e invierno.
 - [Asesoría de imagen](https://zaquiel.com/servicios/): sesión online de estilo, análisis de color, armario cápsula y personal shopping.
@@ -16,7 +16,8 @@ Contacto: Info@zaquiel.com. Los enlaces a Amazon de la sección de favoritos son
 
 - [YouTube](https://www.youtube.com/@ZaquielOfficial): canal de vídeos de Zaquiel.
 - [X](https://x.com/ZaquielMayorga): perfil @ZaquielMayorga.
-- [Instagram](https://www.instagram.com/zaquielmoney/): perfil @zaquielmoney.
+- [Instagram](https://www.instagram.com/zaquielofficial/): perfil @zaquielofficial.
+- [TikTok](https://www.tiktok.com/@zaquielofficial): perfil @zaquielofficial.
 
 ## Optional
 
