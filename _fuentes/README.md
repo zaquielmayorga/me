@@ -3,13 +3,12 @@
 ## Activar el formulario de Kit
 Edita **solo** `assets/js/kit.js`: el formulario ya está activo con `KIT_FORM_ID = '10256696'`; si cambia, edita ese valor
 del formulario (Kit → Grow → Landing Pages & Forms; aparece en `.../forms/1234567/subscriptions`).
-Sirve para /guia/ y /test/. Después, en Kit:
+Sirve para la portada, /guia/ y /test/. Después, en Kit:
 - sube el PDF revisado como archivo del correo de bienvenida/confirmación;
 - crea el campo `first_name` si no existe y revisa que el doble opt-in esté activado.
 
 ## Guía en PDF
 Edita `_fuentes/guia-pdf.html` y ejecuta `python3 _fuentes/generar_pdf.py`.
-Quita "BORRADOR" de la portada cuando esté revisada.
 Ojo: el PDF no está enlazado en la web, pero al publicarse el repo queda accesible en
 `/guia/guia-estilo-old-money.pdf` para quien conozca la URL (y el repo, si es público).
 
@@ -24,3 +23,11 @@ instaladas; si no, otra serif del sistema.
 
 ## Otros pendientes
 Busca `PENDIENTE` en el repo (`grep -rn PENDIENTE . --exclude-dir=.git`).
+
+## Icono para iOS
+`python3 _fuentes/generar_icono.py` regenera `assets/img/apple-touch-icon.png` (180×180)
+a partir de `img/favicon.svg`, con fondo #111111 y acento #D4A359.
+
+## Favoritos
+La página `/favoritos/` existe en el repo pero está oculta (sin enlaces, fuera del
+sitemap y con `noindex`) hasta que haya un tag de Amazon Afiliados.
