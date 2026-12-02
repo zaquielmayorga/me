@@ -23,17 +23,6 @@
 
 /* Último vídeo: fachada 9:16; el iframe solo se crea al hacer clic (home.js). */
 .video{display:flex;flex-direction:column;align-items:center;gap:32px}
-.video-marco{position:relative;width:100%;max-width:320px;aspect-ratio:9/16;background:var(--superficie-alta)}
-.video-marco iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.video-play{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;overflow:hidden;background:var(--superficie-alta)}
-.video-play:hover{background:var(--superficie-alta)}
-.video-play picture{display:block;width:100%;height:100%}
-.video-play img{width:100%;height:100%;max-width:none;object-fit:cover}
-.video-icono{position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:var(--acento);border:1px solid var(--acento)}
-.video-icono::after{content:"";position:absolute;left:27px;top:21px;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent var(--sobre-acento)}
-.video-play:hover .video-icono{background:var(--acento-hover)}
-.video-play:focus-visible{outline:3px solid var(--acento);outline-offset:4px}
-.video-sin-js{position:absolute;left:0;right:0;bottom:0;padding:12px;background:var(--superficie)}
 .video-texto{max-width:420px}
 @media(min-width:820px){
   .video{flex-direction:row;justify-content:center;gap:88px;text-align:left}

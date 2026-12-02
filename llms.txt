@@ -1,24 +1,33 @@
 # Zaquiel Mayorga
 
-> Zaquiel Mayorga es un creador de contenido de moda masculina con estética "old money". Su web, en español, ofrece una guía gratuita de básicos, un test orientativo de colorimetría y asesoría de imagen.
+> Zaquiel Mayorga es un creador latino de moda masculina afincado en Barcelona. En @ZaquielOfficial comparte ideas de estilo old money, outfits y accesorios para vestir bien con un presupuesto real. Su web oficial de moda masculina es zaquiel.com.
 
-Contacto: Info@zaquiel.com.
+Contacto público: Info@zaquiel.com.
+
+## Quién es
+
+- [Sobre Zaquiel Mayorga](https://zaquiel.com/sobre-mi/): perfil del creador de moda, conocido como ZaquielOfficial.
 
 ## Secciones
 
-- [Inicio](https://zaquiel.com/): portada con presentación (hero), un Short de YouTube con un look de abrigo camel, accesos a la guía, el test de colorimetría y la asesoría, y formulario para recibir la guía.
-- [Guía de estilo old money: 10 básicos](https://zaquiel.com/guia/): guía gratuita en PDF que se recibe por correo, tras confirmar la suscripción.
-- [Test de colorimetría](https://zaquiel.com/test/): 10 preguntas para orientarse entre primavera, verano, otoño e invierno.
-- [Asesoría de imagen](https://zaquiel.com/servicios/): sesión online de estilo, análisis de color, armario cápsula y personal shopping.
+- [Inicio](https://zaquiel.com/): Moda, estilo, accesorios e imagen para hombre.
+- [Cómo vestir bien: diez básicos](https://zaquiel.com/estilo/): Guía abierta con combinaciones, errores habituales y tres conjuntos de ejemplo.
+- [Guía en PDF](https://zaquiel.com/guia/): Guía gratuita por correo, tras confirmar la suscripción.
+- [Outfits de hombre](https://zaquiel.com/outfits/): Looks del canal y cómo adaptarlos a tu armario.
+- [Accesorios de hombre](https://zaquiel.com/accesorios/): Cómo elegir relojes, pendientes, cadenas y cinturones.
+- [Vídeos de moda masculina](https://zaquiel.com/canal/): Tres Shorts de @ZaquielOfficial con consejos de estilo.
+- [Test de colorimetría](https://zaquiel.com/test/): Diez preguntas para orientarse entre las cuatro estaciones.
+- [Asesoría de imagen](https://zaquiel.com/servicios/): Sesión de estilo, análisis de color, armario cápsula y personal shopping.
 
-## Redes
+## Perfiles oficiales
 
-- [YouTube](https://www.youtube.com/@ZaquielOfficial): canal de vídeos de Zaquiel.
-- [X](https://x.com/ZaquielMayorga): perfil @ZaquielMayorga.
-- [Instagram](https://www.instagram.com/zaquielofficial/): perfil @zaquielofficial.
-- [TikTok](https://www.tiktok.com/@zaquielofficial): perfil @zaquielofficial.
+- [YouTube](https://www.youtube.com/@ZaquielOfficial)
+- [Instagram](https://www.instagram.com/zaquielofficial/)
+- [TikTok](https://www.tiktok.com/@zaquielofficial)
+- [X](https://x.com/ZaquielMayorga)
+- [LinkedIn](https://www.linkedin.com/in/zaquielmayorga)
 
 ## Optional
 
-- [Política de privacidad](https://zaquiel.com/privacidad/): tratamiento de datos personales.
-- [Aviso legal](https://zaquiel.com/aviso-legal/): titular y condiciones de uso.
+- [Política de privacidad](https://zaquiel.com/privacidad/)
+- [Aviso legal](https://zaquiel.com/aviso-legal/)

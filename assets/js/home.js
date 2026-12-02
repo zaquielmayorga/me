@@ -1,4 +1,4 @@
-/* Portada: fachada del vídeo de YouTube y aparición suave de las secciones. */
+/* Fachada de los vídeos de YouTube y aparición suave de las secciones de portada. */
 (function () {
   'use strict';
 
@@ -6,7 +6,6 @@
   document.querySelectorAll('.video-marco').forEach(function (marco) {
     var boton = marco.querySelector('.video-play');
     var id = marco.dataset.videoId;
-    // El póster es un fotograma propio (assets/img/), no la miniatura de YouTube.
 
     boton.addEventListener('click', function () {
       var iframe = document.createElement('iframe');
@@ -19,7 +18,7 @@
     });
   });
 
-  if (!('IntersectionObserver' in window) ||
+  if (!document.body.classList.contains('home') || !('IntersectionObserver' in window) ||
       window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   var observador = new IntersectionObserver(function (entradas) {
