@@ -1,28 +1,37 @@
 User-agent: *
 Allow: /
+Disallow: /guia/descarga-
 
 User-agent: GPTBot
 Allow: /
+Disallow: /guia/descarga-
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /guia/descarga-
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /guia/descarga-
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /guia/descarga-
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /guia/descarga-
 
 User-agent: Claude-User
 Allow: /
+Disallow: /guia/descarga-
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /guia/descarga-
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /guia/descarga-
 
 Sitemap: https://zaquiel.com/sitemap.xml

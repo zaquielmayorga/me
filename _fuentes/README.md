@@ -9,8 +9,11 @@ y la confirmación automática desactivada. Revisa que el campo `first_name` exi
 ## Guía en PDF
 Edita `_fuentes/guia-pdf.html` y ejecuta `python3 _fuentes/generar_pdf.py`.
 El PDF se genera en `_fuentes/guia-estilo-old-money.pdf` y se ignora en Git.
-Para actualizar la descarga, sube ese archivo al formulario en Kit desde
-Settings → Confirmation email → Download y guarda el formulario.
+La copia publicada está en `guia/descarga-12c3b0ae4df6cc6c/guia-estilo-old-money.pdf`
+(https://zaquiel.com/guia/descarga-12c3b0ae4df6cc6c/guia-estilo-old-money.pdf)
+y también se entrega desde el formulario en Kit.
+Para actualizar la descarga, sustituye ese archivo en el repo y súbelo al
+formulario en Kit desde Settings → Confirmation email → Download, y guarda el formulario.
 
 ## Imagen para redes (Open Graph / Twitter)
 `python3 _fuentes/generar_og.py` regenera `assets/img/og-zaquiel.jpg` (1200×630) con Pillow.
