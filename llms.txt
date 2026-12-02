@@ -1,0 +1,24 @@
+# Zaquiel Mayorga
+
+> Zaquiel Mayorga es un creador de contenido de moda masculina con estética "old money". Su web, en español, ofrece una guía gratuita de básicos, un test orientativo de colorimetría y asesoría de imagen.
+
+Contacto: Info@zaquiel.com.
+
+## Secciones
+
+- [Inicio](https://zaquiel.com/): portada con presentación (hero), último vídeo de YouTube, accesos a la guía, el test de colorimetría y la asesoría, y formulario para recibir la guía.
+- [Guía de estilo old money: 10 básicos](https://zaquiel.com/guia/): guía gratuita en PDF que se recibe por correo, tras confirmar la suscripción.
+- [Test de colorimetría](https://zaquiel.com/test/): 10 preguntas para orientarse entre primavera, verano, otoño e invierno.
+- [Asesoría de imagen](https://zaquiel.com/servicios/): sesión online de estilo, análisis de color, armario cápsula y personal shopping.
+
+## Redes
+
+- [YouTube](https://www.youtube.com/@ZaquielOfficial): canal de vídeos de Zaquiel.
+- [X](https://x.com/ZaquielMayorga): perfil @ZaquielMayorga.
+- [Instagram](https://www.instagram.com/zaquielofficial/): perfil @zaquielofficial.
+- [TikTok](https://www.tiktok.com/@zaquielofficial): perfil @zaquielofficial.
+
+## Optional
+
+- [Política de privacidad](https://zaquiel.com/privacidad/): tratamiento de datos personales.
+- [Aviso legal](https://zaquiel.com/aviso-legal/): titular y condiciones de uso.

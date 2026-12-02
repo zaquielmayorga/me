@@ -1,0 +1,23 @@
+/* Cabecera y pie comunes (también en la home de Canva).
+   Medidas en px a propósito: la home cambia el font-size raíz. */
+:root{color-scheme:dark;
+  --fondo:#111111;--superficie:#181818;--superficie-alta:#1c1c1c;
+  --texto:#F4F1EA;--texto-suave:#C8C4BA;
+  --acento:#D4A359;--acento-hover:#E0B572;--sobre-acento:#111111;
+  --filete:rgba(212,163,89,.45);--borde-campo:#7a766d;
+  --serif:"Cormorant Garamond","EB Garamond","Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif}
+.zm-header,.zm-footer{font-family:var(--serif);background:var(--superficie);color:var(--texto);font-size:17px;line-height:1.5;font-kerning:normal}
+.zm-header *,.zm-footer *{box-sizing:border-box;font-family:var(--serif)}
+.zm-header{border-bottom:3px double var(--acento)}
+.zm-wrap{max-width:1080px;margin:0 auto;padding:14px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px}
+.zm-brand{font-size:23px;letter-spacing:.12em;text-transform:uppercase;color:var(--texto);text-decoration:none}
+.zm-header ul,.zm-footer ul{display:flex;flex-wrap:wrap;gap:2px 18px;list-style:none;margin:0;padding:0}
+.zm-header a,.zm-footer a{color:var(--texto);text-decoration:none;display:inline-block;padding:4px 0;border-bottom:1px solid transparent}
+.zm-header a:hover,.zm-footer a:hover,.zm-header a[aria-current="page"]{border-bottom-color:var(--acento)}
+.zm-header a:focus-visible,.zm-footer a:focus-visible{outline:2px solid var(--acento);outline-offset:3px}
+.zm-footer{border-top:3px double var(--acento)}
+.zm-footer .zm-wrap{flex-direction:column;text-align:center;padding:30px 20px;gap:12px}
+.zm-footer ul{justify-content:center}
+.zm-footer p{margin:0;font-size:15px;color:var(--texto-suave)}
+.zm-skip{position:absolute;left:-9999px}
+.zm-skip:focus{left:8px;top:8px;z-index:100;background:var(--acento);color:var(--sobre-acento);padding:8px 12px}
