@@ -6,7 +6,7 @@ Contacto: Info@zaquiel.com.
 
 ## Secciones
 
-- [Inicio](https://zaquiel.com/): portada con presentación (hero), último vídeo de YouTube, accesos a la guía, el test de colorimetría y la asesoría, y formulario para recibir la guía.
+- [Inicio](https://zaquiel.com/): portada con presentación (hero), un Short de YouTube con un look de abrigo camel, accesos a la guía, el test de colorimetría y la asesoría, y formulario para recibir la guía.
 - [Guía de estilo old money: 10 básicos](https://zaquiel.com/guia/): guía gratuita en PDF que se recibe por correo, tras confirmar la suscripción.
 - [Test de colorimetría](https://zaquiel.com/test/): 10 preguntas para orientarse entre primavera, verano, otoño e invierno.
 - [Asesoría de imagen](https://zaquiel.com/servicios/): sesión online de estilo, análisis de color, armario cápsula y personal shopping.

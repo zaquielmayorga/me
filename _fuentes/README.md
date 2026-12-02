@@ -21,6 +21,11 @@ instaladas; si no, otra serif del sistema.
 `python3 _fuentes/generar_hero.py` exporta a `assets/img/` las versiones webp y jpg
 (móvil 5/4, escritorio 4/5) a partir de `_fuentes/hero-detalle.jpg`.
 
+## Vídeo de la portada
+Short `NqT2LXc8ZtQ` (abrigo camel). `python3 _fuentes/generar_poster_video.py` exporta el póster
+(360 y 720 px, webp y jpg) desde `_fuentes/video-abrigo-camel.jpg`, un fotograma del vídeo.
+Para cambiar de vídeo: `data-video-id`, el enlace `noscript`, el póster, los textos y el `VideoObject` de `index.html`.
+
 ## Otros pendientes
 Busca `PENDIENTE` en el repo (`grep -rn PENDIENTE . --exclude-dir=.git`).
 

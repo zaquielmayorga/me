@@ -5,15 +5,8 @@
   // El reproductor (youtube-nocookie) solo se carga cuando el usuario lo pide.
   document.querySelectorAll('.video-marco').forEach(function (marco) {
     var boton = marco.querySelector('.video-play');
-    var miniatura = boton.querySelector('img');
     var id = marco.dataset.videoId;
-
-    // Si no hay miniatura en alta resolución, se usa la estándar.
-    function respaldo() {
-      miniatura.removeEventListener('error', respaldo);
-      miniatura.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';
-    }
-    miniatura.addEventListener('error', respaldo);
+    // El póster es un fotograma propio (assets/img/), no la miniatura de YouTube.
 
     boton.addEventListener('click', function () {
       var iframe = document.createElement('iframe');
