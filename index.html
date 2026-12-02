@@ -19,13 +19,13 @@
   <meta property="og:image" content="https://zaquiel.com/assets/img/og-zaquiel.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Zaquiel Mayorga, vestido de negro y con gafas de sol, junto al titular «Estilo masculino old money con presupuesto real»">
+  <meta property="og:image:alt" content="Detalle de un look: chaqueta gris, cuello alto negro y reloj, junto al titular «Estilo masculino old money con presupuesto real»">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@ZaquielMayorga">
   <meta name="twitter:title" content="Zaquiel Mayorga | Moda masculina old money y asesoría de imagen">
   <meta name="twitter:description" content="Moda masculina con estética old money: guía gratuita de básicos, test de colorimetría y asesoría de imagen para hombre con Zaquiel Mayorga.">
   <meta name="twitter:image" content="https://zaquiel.com/assets/img/og-zaquiel.jpg">
-  <meta name="twitter:image:alt" content="Zaquiel Mayorga, vestido de negro y con gafas de sol, junto al titular «Estilo masculino old money con presupuesto real»">
+  <meta name="twitter:image:alt" content="Detalle de un look: chaqueta gris, cuello alto negro y reloj, junto al titular «Estilo masculino old money con presupuesto real»">
   <link rel="stylesheet" href="/assets/css/nav.css">
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/home.css">
@@ -88,8 +88,23 @@
         <a class="boton hero-cta" href="/guia/">Descarga la guía gratis</a>
       </div>
       <figure class="hero-foto">
-        <img src="/images/NQXDx354cvFC.jpg" width="1546" height="2319" alt="Zaquiel Mayorga sentado con las piernas cruzadas, vestido de negro y con gafas de sol, sosteniendo un puro" loading="eager" fetchpriority="high">
-        <figcaption>Foto: Xavi Oller</figcaption>
+        <picture>
+          <source media="(min-width: 820px)" type="image/webp"
+            srcset="/assets/img/hero-detalle-escritorio-440.webp 440w, /assets/img/hero-detalle-escritorio-880.webp 880w"
+            sizes="440px">
+          <source media="(min-width: 820px)" type="image/jpeg"
+            srcset="/assets/img/hero-detalle-escritorio-440.jpg 440w, /assets/img/hero-detalle-escritorio-880.jpg 880w"
+            sizes="440px">
+          <source type="image/webp"
+            srcset="/assets/img/hero-detalle-movil-800.webp 800w, /assets/img/hero-detalle-movil-1500.webp 1500w"
+            sizes="(max-width: 440px) calc(100vw - 48px), 440px">
+          <img src="/assets/img/hero-detalle-movil-800.jpg"
+            srcset="/assets/img/hero-detalle-movil-800.jpg 800w, /assets/img/hero-detalle-movil-1500.jpg 1500w"
+            sizes="(max-width: 440px) calc(100vw - 48px), 440px"
+            width="800" height="640"
+            alt="Detalle de un look: chaqueta gris, cuello alto negro y reloj"
+            loading="eager" fetchpriority="high">
+        </picture>
       </figure>
     </section>
 

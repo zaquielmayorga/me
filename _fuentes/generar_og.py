@@ -11,7 +11,7 @@ raiz = Path(__file__).resolve().parent.parent
 FONDO, TEXTO, ACENTO = "#111111", "#F4F1EA", "#D4A359"
 ANCHO, ALTO = 1200, 630
 ANCHO_FOTO = 560
-RECORTE = (420, 110, 1380, 1190)  # cara y torso, en píxeles de la foto original
+RECORTE = (400, 0, 1616, 1368)  # detalle: manos, reloj y chaqueta, sin la casa
 
 
 def ruta_fuente():
@@ -36,9 +36,9 @@ def fuente(fichero, cuerpo, peso):
 
 lienzo = Image.new("RGB", (ANCHO, ALTO), FONDO)
 
-foto = Image.open(raiz / "images/NQXDx354cvFC.jpg").convert("RGB").crop(RECORTE)
+foto = Image.open(raiz / "_fuentes/hero-detalle.jpg").convert("RGB").crop(RECORTE)
 foto = foto.resize((ANCHO_FOTO, ALTO), Image.LANCZOS)
-# El negro del estudio es más oscuro que el fondo de marca: se iguala a #111111.
+# Cualquier negro más oscuro que el fondo de marca se iguala a #111111.
 foto = ImageChops.lighter(foto, Image.new("RGB", foto.size, FONDO))
 fundido = Image.new("L", foto.size, 255)
 d = ImageDraw.Draw(fundido)
