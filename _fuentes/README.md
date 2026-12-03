@@ -32,9 +32,10 @@ Para cambiar de vídeo: `data-video-id`, el enlace `noscript`, el póster, los t
 ## Otros pendientes
 Busca `PENDIENTE` en el repo (`grep -rn PENDIENTE . --exclude-dir=.git`).
 
-## Icono para iOS
-`python3 _fuentes/generar_icono.py` regenera `assets/img/apple-touch-icon.png` (180×180)
-a partir de `img/favicon.svg`, con fondo #111111 y acento #D4A359.
+## Favicon e iconos
+`python3 _fuentes/generar_icono.py` regenera a partir de `img/favicon.svg` (fondo #111111, acento #D4A359)
+`assets/img/favicon-{48x48,96x96,192x192,512x512}.png`, `assets/img/apple-touch-icon.png` (180×180) y `favicon.ico` (16, 32 y 48).
+El manifest es `site.webmanifest`. El favicon viejo de `images/` no se publica (excluido en `_config.yml`).
 
 ## Favoritos
 La página `/favoritos/` existe en el repo pero está oculta (sin enlaces, fuera del
