@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111111">
   <meta name="msvalidate.01" content="268708DF15E66F57C34FC2EFF038330C">
-  <title>Zaquiel Mayorga | Moda masculina old money y asesoría de imagen</title>
-  <meta name="description" content="Moda masculina, estilo old money, accesorios e imagen para hombre con Zaquiel Mayorga (@ZaquielOfficial). Guía gratis, test de color y asesoría.">
+  <title>Zaquiel Mayorga | Moda masculina y estilo old money</title>
+  <meta name="description" content="Moda masculina en español con Zaquiel Mayorga (@ZaquielOfficial): estilo old money, outfits, accesorios y asesoría de imagen. Guía y test de color gratis.">
   <link rel="canonical" href="https://zaquiel.com/">
   <link rel="icon" href="/assets/img/favicon-48x48.png" type="image/png" sizes="48x48">
   <link rel="icon" href="/assets/img/favicon-96x96.png" type="image/png" sizes="96x96">
@@ -19,16 +19,16 @@
   <meta property="og:site_name" content="Zaquiel Mayorga">
   <meta property="og:locale" content="es_ES">
   <meta property="og:url" content="https://zaquiel.com/">
-  <meta property="og:title" content="Zaquiel Mayorga | Moda masculina old money y asesoría de imagen">
-  <meta property="og:description" content="Moda masculina, estilo old money, accesorios e imagen para hombre con Zaquiel Mayorga (@ZaquielOfficial). Guía gratis, test de color y asesoría.">
+  <meta property="og:title" content="Zaquiel Mayorga | Moda masculina y estilo old money">
+  <meta property="og:description" content="Moda masculina en español con Zaquiel Mayorga (@ZaquielOfficial): estilo old money, outfits, accesorios y asesoría de imagen. Guía y test de color gratis.">
   <meta property="og:image" content="https://zaquiel.com/assets/img/og-zaquiel.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Detalle de un look: chaqueta gris, cuello alto negro y reloj, junto al titular «Estilo masculino old money con presupuesto real»">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@ZaquielMayorga">
-  <meta name="twitter:title" content="Zaquiel Mayorga | Moda masculina old money y asesoría de imagen">
-  <meta name="twitter:description" content="Moda masculina, estilo old money, accesorios e imagen para hombre con Zaquiel Mayorga (@ZaquielOfficial). Guía gratis, test de color y asesoría.">
+  <meta name="twitter:title" content="Zaquiel Mayorga | Moda masculina y estilo old money">
+  <meta name="twitter:description" content="Moda masculina en español con Zaquiel Mayorga (@ZaquielOfficial): estilo old money, outfits, accesorios y asesoría de imagen. Guía y test de color gratis.">
   <meta name="twitter:image" content="https://zaquiel.com/assets/img/og-zaquiel.jpg">
   <meta name="twitter:image:alt" content="Detalle de un look: chaqueta gris, cuello alto negro y reloj, junto al titular «Estilo masculino old money con presupuesto real»">
   <link rel="stylesheet" href="/assets/css/nav.css">
@@ -44,12 +44,24 @@
       "name": "Zaquiel Mayorga",
       "alternateName": [
         "Zaquiel",
-        "ZaquielOfficial"
+        "ZaquielOfficial",
+        "@ZaquielOfficial"
       ],
       "url": "https://zaquiel.com/sobre-mi/",
-      "image": "https://zaquiel.com/assets/img/zaquiel-perfil.jpg",
+      "mainEntityOfPage": {
+        "@id": "https://zaquiel.com/sobre-mi/#perfil"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://zaquiel.com/#foto-perfil",
+        "url": "https://zaquiel.com/assets/img/zaquiel-perfil.jpg",
+        "width": 640,
+        "height": 640,
+        "caption": "Zaquiel Mayorga con gafas de sol y abrigo camel"
+      },
       "jobTitle": "Creador de contenido de moda masculina",
       "description": "Zaquiel Mayorga es un creador latino de moda masculina afincado en Barcelona. En @ZaquielOfficial comparte ideas de estilo old money, outfits y accesorios para vestir bien con un presupuesto real.",
+      "disambiguatingDescription": "Creador de moda masculina en español (YouTube @ZaquielOfficial) con sede en Barcelona; titular de zaquiel.com.",
       "homeLocation": {
         "@type": "Place",
         "address": {
@@ -58,11 +70,15 @@
           "addressCountry": "ES"
         }
       },
+      "knowsLanguage": "es",
       "knowsAbout": [
         "Moda masculina",
         "Estilo old money",
         "Outfits para hombre",
+        "Básicos de armario para hombre",
         "Accesorios de hombre",
+        "Colorimetría masculina",
+        "Armario cápsula",
         "Asesoría de imagen"
       ],
       "email": "mailto:Info@zaquiel.com",
@@ -77,9 +93,14 @@
       "@type": "WebSite",
       "@id": "https://zaquiel.com/#web",
       "name": "Zaquiel Mayorga",
+      "alternateName": "ZaquielOfficial",
       "url": "https://zaquiel.com/",
+      "description": "Web oficial de moda masculina de Zaquiel Mayorga: estilo old money, outfits, accesorios, test de colorimetría y asesoría de imagen para hombre.",
       "inLanguage": "es-ES",
       "publisher": {
+        "@id": "https://zaquiel.com/#zaquiel"
+      },
+      "about": {
         "@id": "https://zaquiel.com/#zaquiel"
       }
     },
@@ -104,6 +125,7 @@
     }
   ]
 }
+
 </script>
 </head>
 <body class="home">
@@ -186,9 +208,9 @@
       <h2 id="empieza-titulo">Por dónde empezar</h2>
       <ul class="tarjetas">
         <li class="tarjeta">
-          <a href="/guia/">
-            <h3>Guía gratis en PDF</h3>
-            <p>Diez básicos old money, cómo combinarlos y qué evitar.</p>
+          <a href="/estilo/">
+            <h3>Los 10 básicos old money</h3>
+            <p>Guía abierta: diez prendas, cómo combinarlas y qué evitar. También en PDF.</p>
           </a>
         </li>
         <li class="tarjeta">
